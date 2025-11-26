@@ -1,0 +1,19 @@
+{
+  "name": "doctor-appointment-website",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "install:backend": "npm --prefix backend install",
+    "start:backend": "npm --prefix backend run server",
+    "start:backend-no-reload": "npm --prefix backend start",
+    "install:frontend": "npm --prefix frontend install",
+    "start:frontend": "npm --prefix frontend run dev",
+    "install:admin": "npm --prefix admin install",
+    "start:admin": "npm --prefix admin run dev",
+    "install:all": "npm run install:backend && npm run install:frontend && npm run install:admin",
+    "start:all": "npm run install:all && npx concurrently \"npm run start:backend\" \"npm run start:frontend\" \"npm run start:admin\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}

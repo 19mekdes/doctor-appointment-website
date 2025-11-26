@@ -1,0 +1,14 @@
+{
+  "watch": [
+    "./"
+  ],
+  "ignore": [
+    "node_modules/**",
+    "*.env",
+    ".env",
+    ".git/**",
+    "logs/**",
+    "*.log"
+  ],
+  "ext": "js,json"
+}
